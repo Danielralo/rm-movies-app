@@ -1,0 +1,2 @@
+Aquí van las fotos del encabezado (tormenta.jpg, lowrider.jpg, mafia.jpg, miami.jpg).
+No se incluyen en el repo público; sin ellas la app muestra un degradado.
